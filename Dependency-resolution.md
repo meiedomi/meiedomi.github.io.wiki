@@ -1,5 +1,3 @@
-Dependency resolution
-
 Besides the typical Nuget conflict resolution (https://learn.microsoft.com/en-us/nuget/concepts/dependency-resolution), here are some random facts:
 
 * Each .csproj compiles its dependent projects and contains copies of these DLLs in its bin folder. No Nuget packages are put into bin.
