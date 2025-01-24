@@ -41,3 +41,6 @@ DISPOSED!
 ```
 
 The number `3` should not even be observed by the `MagicReceiver`, because technically, the component should no longer exist by that time.
+
+What this means:
+* We shall not rely on the order of things, they don't align with the rendering
