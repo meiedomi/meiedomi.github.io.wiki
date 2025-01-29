@@ -1,4 +1,4 @@
-# General remarks
+# General Remarks
 * A snapshots is a kind of read-only database, so it can be used as a database.
 * It works with copy-on-write (CoW) semantics, so creating it is instant while maintaining it is costly, cause every change in the source database needs to trigger a copy to the snapshot.
 * The snapshot works on the data pages (8KB) level, so entire pages are copied, not just individual records.
@@ -13,8 +13,10 @@ Snapshots cannot be created and/or restored in the SSMS UI. Instead, use the fol
 ## Create snapshot
 ```sql
 CREATE DATABASE your_database_snapshot
-ON 
-(NAME = your_database, FILENAME = 'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Data\your_database_snapshot.ss')
+ON (
+  NAME = your_database,
+  FILENAME = 'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Data\your_database_snapshot.ss'
+)
 AS SNAPSHOT OF your_database;
 ```
 
