@@ -14,11 +14,12 @@ Snapshots cannot be created and/or restored in the SSMS UI. Instead, use the fol
 ```sql
 CREATE DATABASE your_database_snapshot
 ON (
-  NAME = your_database,
+  NAME = your_database_logical_filename,
   FILENAME = 'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\Data\your_database_snapshot.ss'
 )
 AS SNAPSHOT OF your_database;
 ```
+Note: Every database has one or many physical files (.md files or .ss files in case of snapshots) but also logical file names as well as database instance names. All of those are different.
 
 ## Restore snapshot
 ```sql
