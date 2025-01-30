@@ -4,3 +4,6 @@
 * A database **user** is per database instance, and it may be a standalone user or linked with a login.
 * All database objects that are securable can have an owner. An owner grants unlimited permissions implicitly. It is useful that every object has a clearly defined single owner, to ensure that users cannot lock themselves out of access.
 * Some pre-defined roles cannot be used as the owner of a securable, like `db_datawriter`.
+
+Resources:
+* Regarding application roles: https://stackoverflow.com/questions/31038943/when-to-use-an-application-role-in-a-database
