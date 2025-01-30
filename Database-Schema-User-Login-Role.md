@@ -3,3 +3,4 @@
 * A **login** is per database server instance, and it can be linked to one or many database users.
 * A database **user** is per database instance, and it may be a standalone user or linked with a login.
 * All database objects that are securable can have an owner. An owner grants unlimited permissions implicitly. It is useful that every object has a clearly defined single owner, to ensure that users cannot lock themselves out of access.
+* Some pre-defined roles cannot be used as the owner of a securable, like `db_datawriter`.
